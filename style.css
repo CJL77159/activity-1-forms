@@ -1,0 +1,153 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+
+h1 {
+    color: #8054b8;
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.profile-card {
+    background-color: white;
+    width: 300px;
+    padding-bottom: 25px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.profile-header {
+    background-color: #4169e1;
+    height: 110px;
+}
+
+.profile-picture {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+    margin-top: -60px;
+}
+
+.profile-card h2 {
+    margin: 10px 0 5px;
+}
+
+.profile-card p {
+    margin: 5px;
+    color: #555555;
+}
+
+.social-icons {
+    margin: 20px 0;
+}
+
+.social-icons span {
+    display: inline-block;
+    background-color: #4169e1;
+    color: white;
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    border-radius: 50%;
+    margin: 5px;
+}
+
+.buttons button {
+    background-color: #4169e1;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.login-card {
+    background-color: white;
+    width: 330px;
+    padding: 30px;
+    border: 5px solid #5050d8;
+    text-align: left;
+}
+
+.login-card h2 {
+    text-align: center;
+    font-weight: normal;
+    color: #444444;
+    margin-bottom: 30px;
+}
+
+.login-card label {
+    display: block;
+    margin-top: 15px;
+    color: #444444;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #999999;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.login-card form > button {
+    display: block;
+    width: 130px;
+    margin: 25px auto 20px;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.login-card a {
+    display: block;
+    color: blue;
+    text-decoration: none;
+    border-bottom: 1px solid blue;
+    padding-bottom: 10px;
+}
+
+.login-with {
+    text-align: center;
+    color: #777777;
+    margin-top: 15px;
+}
+
+.social-login {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.social-login button {
+    background-color: white;
+    border: 1px solid #999999;
+    padding: 10px;
+    border-radius: 5px;
+    flex: 1;
+}
